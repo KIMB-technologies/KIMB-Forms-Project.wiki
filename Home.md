@@ -9,5 +9,6 @@
     - delete submissions, entire poll
 
 ## Other
+- check translation and tooltips
 - install guide
 - license and package (repo files) check
