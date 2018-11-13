@@ -2,7 +2,6 @@
 ## Development
 - Poll 
     - submit
-    - Markdown plain url to link
 - Admin
     - view submissions
     - edit general texts
