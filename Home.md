@@ -1,7 +1,5 @@
 # ToDo
 ## Development
-- Poll 
-    - submit
 - Admin
     - view submissions
     - edit general texts
