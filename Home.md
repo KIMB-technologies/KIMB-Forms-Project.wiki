@@ -14,6 +14,7 @@
 - install guide
 - apache config examples `.htaccess`
     - URL Rewrite
+- PHP 5.6. Support (define random_int shoulde work)
 - parallel submissions test
 
 &rarr; V1.0 Beta
