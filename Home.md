@@ -16,4 +16,4 @@
     - URL Rewrite
 - parallel submissions test
 
-&rarr; Beta
+&rarr; V1.0 Beta
