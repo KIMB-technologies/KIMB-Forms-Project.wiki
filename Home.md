@@ -1,11 +1,9 @@
 # ToDo
 ## Development
 - Admin
-    - view submissions
     - edit general texts
     - edit each possibility
     - delete submissions, entire poll
-    - export
 
 &rarr; V1.0 Alpha
 
