@@ -1,18 +1,5 @@
-# ToDo
-## Development
-- Admin
-    - edit general texts
-    - edit each possibility
-    - delete submissions, entire poll
+# KIMB-Forms-Project
 
-&rarr; V1.0 Alpha
-
-## Other
-- check translation and tooltips
-- install guide
-- apache config examples `.htaccess`
-    - URL Rewrite
-- PHP 5.6. Support (define random_int should work)
-- parallel submissions test
-
-&rarr; V1.0 Beta
+- [Source](https://github.com/KIMB-technologies/KIMB-Forms-Project/)
+- [Issues and Planned Features](https://github.com/KIMB-technologies/KIMB-Forms-Project/issues)
+- [Installation Instructions](https://github.com/KIMB-technologies/KIMB-Forms-Project/blob/master/INSTALL.md)
