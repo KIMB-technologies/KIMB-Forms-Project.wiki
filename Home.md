@@ -5,7 +5,8 @@ The main system should work (1.0 Alpha), but there may (will) be bugs.
 Also the following points have to be done to the Beta Version:
 
 - check translation and tooltips
-- update install guide
+- update install guide/ upgrade
+    - Version as constant in Utilities!
 - URL Rewrite (incl. `.htaccess`)
 - parallel submissions test
 
